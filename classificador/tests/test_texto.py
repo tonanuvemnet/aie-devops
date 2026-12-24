@@ -5,6 +5,7 @@ from texto import limpar, so_emojis
 
 def test_remove_acentos_e_caixa():
     assert limpar("Péssimo PRODUTO") == "pessimo produto"
+    assert limpar("Ótimo PRODUTO") == "otimo produto"
 
 
 def test_remove_url():
